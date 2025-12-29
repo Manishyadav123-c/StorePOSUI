@@ -1,0 +1,10 @@
+<h4>Roles</h4>
+<input class="form-control" placeholder="Role Name" [(ngModel)]="model.roleName">
+<button class="btn btn-primary mt-2" (click)="save()">Save</button>
+
+<table class="table mt-3">
+ <tr><th>Role</th></tr>
+ <tr *ngFor="let r of roles">
+  <td>{{r.roleName}}</td>
+ </tr>
+</table>

@@ -1,0 +1,21 @@
+<h4>Users</h4>
+
+<input class="form-control" placeholder="User Name" [(ngModel)]="model.userName">
+<input class="form-control mt-2" placeholder="Password" [(ngModel)]="model.passwordHash">
+
+<ng-select class="mt-2"
+ [items]="roles"
+ bindLabel="roleName"
+ bindValue="roleGuid"
+ [(ngModel)]="model.roleGuid">
+</ng-select>
+
+<button class="btn btn-success mt-2" (click)="save()">Save</button>
+
+<table class="table mt-3">
+ <tr><th>User</th><th>Role</th></tr>
+ <tr *ngFor="let u of users">
+  <td>{{u.userName}}</td>
+  <td>{{u.roleName}}</td>
+ </tr>
+</table>
